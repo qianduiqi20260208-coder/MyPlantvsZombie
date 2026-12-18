@@ -14,3 +14,9 @@
 1、这个项目是开发环境是visual studio 2017
 2、不是跨平台的项目，easyX只有windows上才会有。
 3、代码量不大，只是学习项目，无法真正投入使用。
+
+下面是项目的运行效果：
+<img width="903" height="612" alt="2fafdbc915bd5caef7de856fe125c624(2)" src="https://github.com/user-attachments/assets/a868e68a-842d-4371-a424-61e0b51741db" />
+<img width="937" height="625" alt="9e25dcded2fa69e9cfb13084a0e6d14f(1)" src="https://github.com/user-attachments/assets/936eb586-8558-44f6-b7cb-2ae7bfbd4aae" />
+<img width="914" height="627" alt="ce05bffb0185398ffb004fb882dff22a(1)" src="https://github.com/user-attachments/assets/24da9d61-a772-4b36-a055-6340659545ac" />
+<img width="896" height="612" alt="e00d9b925fb3805e82bd626dbb5f7fdb(1)" src="https://github.com/user-attachments/assets/23d42595-abc6-433f-9f55-d68e7ff1c282" />
